@@ -83,13 +83,13 @@ Content platform with flower profiles (scientific name and origin), care guides,
 
 ---
 
-## Open-Source Projects
+## Pinned Repositories
 
 | Project | Description | Stack |
 |---|---|---|
-| [**telegram-shop-bot**](https://github.com/Vahab-Nokhbeh-Zaeim/telegram-shop-bot) | Telegram shop bot with product catalog, inline cart, checkout and admin order notifications | `Python` |
-| [**ai-support-chatbot**](https://github.com/Vahab-Nokhbeh-Zaeim/ai-support-chatbot) | Customer-support chatbot API with retrieval-augmented generation (RAG) | `FastAPI` `LLM` `RAG` |
-| [**shop-api-dotnet**](https://github.com/Vahab-Nokhbeh-Zaeim/shop-api-dotnet) | Online store REST API with orders and stock validation | `C#` `ASP.NET Core` `.NET 10` |
+| [**ai-support-chatbot**](https://github.com/Vahab-Nokhbeh-Zaeim/ai-support-chatbot) | Bilingual FastAPI support chatbot with TF-IDF FAQ search, offline answers and optional OpenAI-compatible LLMs | `FastAPI` `RAG` `LLM` |
+| [**shop-api-dotnet**](https://github.com/Vahab-Nokhbeh-Zaeim/shop-api-dotnet) | ASP.NET Core Minimal API for products and orders, with stock validation and SQLite persistence | `C#` `ASP.NET Core` `.NET 10` |
+| [**telegram-shop-bot**](https://github.com/Vahab-Nokhbeh-Zaeim/telegram-shop-bot) | Persian Python shop bot with a product catalog, inline cart, checkout and owner order notifications | `Python` `Telegram Bot API` |
 
 ---
 
